@@ -1,3 +1,25 @@
+<?php
+require __DIR__ . '/inc/function.inc.php';
+require __DIR__ . '/inc/dbcon.inc.php';
+
+
+$prePage=2;
+$page=(int)($_GET['page'] ?? 1);
+if($page<1) $page=1;
+$offset=($page-1)*$prePage;
+
+
+$stemcount=$pdo->prepare('SELECT COUNT(*) AS `count` FROM `entires`');
+$stemcount->execute();
+$count=$stemcount->fetch(PDO::FETCH_ASSOC)['count'];
+$numpage=ceil($count/$prePage);
+
+$stem=$pdo->prepare('SELECT * FROM `entires` ORDER BY `date` DESC , `id` DESC LIMIT :prepage OFFSET :offset');
+$stem->bindValue("prepage",$prePage,PDO::PARAM_INT);
+$stem->bindValue("offset",$offset,PDO::PARAM_INT);
+$stem->execute();
+$results=$stem->fetchAll();
+?>
 <?php include __DIR__ . '/inc/header.inc.php'; ?>
     <main>
       <div class="container">
