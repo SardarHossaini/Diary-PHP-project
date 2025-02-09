@@ -64,3 +64,137 @@ nav {
 .card_heading {
   margin: 0;
 }
+
+.card_desc-time {
+  color: #328677;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding-top: 1.5rem;
+  padding-bottom: 1rem;
+}
+.card_heading {
+  color: #113343;
+  font-size: 1.75rem;
+}
+.card_heading::after {
+  content: "";
+  display: block;
+  width: 6rem;
+  height: 0.125rem;
+  background-color: #328677;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.card_paragraph {
+  color: #113343;
+  line-height: 1.33em;
+  font-size: 1rem;
+}
+.card_desc-container {
+  padding-left: 1rem;
+  padding-right: 2rem;
+  padding-bottom: 1rem;
+}
+.pagination {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  justify-content: flex-end;
+}
+.pagination-link {
+  display: block;
+  color: #328677;
+  border: 0.125rem solid rgb(200, 200, 200);
+  width: 2rem;
+  height: 2rem;
+  text-decoration: none;
+  text-align: center;
+  line-height: 1.75rem;
+  margin-left: 0.5rem;
+  border-radius: 0.5rem;
+}
+.pagination-link:hover {
+  color: white;
+  background-color: #328677;
+  border: 0.125rem solid #328677;
+}
+.pagination_link-active {
+  border: 0.125rem solid #328677;
+  color: #328677;
+}
+.footer {
+  background-color: #113343;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  margin-top: 2rem;
+}
+.footer::after {
+  content: "";
+  display: block;
+  width: 7.5rem;
+  height: 0.125rem;
+  background-color: white;
+  margin: 0 auto;
+  opacity: 0.5;
+  margin-top: 2.5rem;
+}
+.footer_heading {
+  color: white;
+}
+.footer_desc {
+  color: #8ed8a9;
+  max-width: 20rem;
+  line-height: 1.33rem;
+}
+.form-group {
+  display: flex;
+  margin: 1rem;
+}
+.form-group-label,
+.form-group-input {
+  color: #113343;
+
+  background-color: rgb(200, 200, 200);
+  border-style: solid;
+  border-color: rgb(100, 100, 100);
+
+  padding: 0.5rem 1rem;
+
+  font-weight: bold;
+}
+.form-group-label {
+  text-transform: uppercase;
+  flex: 0 0 7.5rem;
+  border-top-width: 0.125rem;
+  border-left-width: 0.125rem;
+  border-bottom-width: 0.125rem;
+  border-right-width: 0;
+  border-top-left-radius: 0.5rem;
+  border-bottom-left-radius: 0.5rem;
+}
+.form-group-input {
+  flex: 1 0 10rem;
+  border-top-width: 0.125rem;
+  border-right-width: 0.125rem;
+  border-bottom-width: 0.125rem;
+  border-left-width: 0;
+  border-top-right-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+}
+.form-submit {
+  display: flex;
+  justify-content: end;
+  padding-right: 15px;
+}
+.btn {
+  border: 1px solid #f3f4f5;
+  color: white;
+  background-color: #f35a39;
+  padding: 8px;
+  font-size: 18px;
+  border-radius: 5px;
+}
+.button_icon {
+  margin-right: 10px;
+}
