@@ -6,6 +6,17 @@
     <title>Diary Project</title>
     <link rel="stylesheet" href="../style/style.css" />
     <link rel="stylesheet" href="../fontawasome/css/all.css" />
+    <!-- fontAwasome online -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Bootstrap.min.css online -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"
+    />
   </head>
   <body>
     <nav>
